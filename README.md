@@ -14,7 +14,7 @@ I’m currently working on:
 - [LinkedIn](https://linkedin/in/annmcmillan)
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without AI, or an app. 
 ______________________________________________________________________________________
-#### Resume excerpt
+#### Overview
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
 
 Master's Student, Geographical Information Science
