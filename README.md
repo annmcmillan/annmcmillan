@@ -3,12 +3,12 @@
 [Portfolio](https://tinyurl.org/mcmillanmaps/).
 ________________________________________________________________________________
 #### Current Work
-- 🦫  I’m currently working on:
-- beavers
+I’m currently working on:
+- 🦫beavers
 - 🦦rivers
 - 🔥 home fire defense,
 - 🐄 cattle grazing on Mountain meadows + process based restoration.
-- GIS is my favorite video game.
+- GIS is my favorite game.
 #### Contact
 - [Contact](mailto:annmcmillan@gmail.com)
 - [LinkedIn](https://linkedin/in/annmcmillan)
