@@ -1,13 +1,14 @@
 # Ann McMillan
 ___________________________________________________________________________________________
 ###Spatial Ecologist and map-maker | [Portfolio](https://tinyurl.org/mcmillanmaps/).
-### Current Work
+#### Current Work
 - 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration. (yes, it's a lot).
-- 📫 How to reach me: ann.mcmillan@sjsu.edu, linkedin/in/annmcmillan
+####[Contact] (mailto:annmcmillan@gmail.com
+- 📫 How to reach me: ann.mcmillan@sjsu.edu, [LinkedIn](https://linkedin/in/annmcmillan
 - 😄 Pronouns: she/her
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
 
-### Resume Excerpt
+#### Resume Excerpt
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
 
 Master's Student, Geographical Information Science
