@@ -1,5 +1,5 @@
 # Ann McMillan
-## Spatial Ecologist and map-maker | This site was built using [GitHub Pages](https://pages.github.com/).
+## Spatial Ecologist and map-maker | [Portfolio](https://tinyurl.org/mcmillanmaps/).
 ### Current Work
 - 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration. (yes, it's a lot).
 - 📫 How to reach me: ann.mcmillan@sjsu.edu, linkedin/in/annmcmillan
