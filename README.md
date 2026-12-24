@@ -1,14 +1,19 @@
-### Ann McMillan
-___________________________________________________________________________________________
-### Spatial Ecologist and map-maker | [Portfolio](https://tinyurl.org/mcmillanmaps/).
+## Ann McMillan
+### Spatial Ecologist and map-maker
+[Portfolio](https://tinyurl.org/mcmillanmaps/).
+________________________________________________________________________________
 #### Current Work
-- 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration.
+- 🦫  I’m currently working on:
+- beavers
+- 🦦rivers
+- 🔥 home fire defense,
+- 🐄 cattle grazing on Mountain meadows + process based restoration.
 - GIS is my favorite video game.
 #### Contact
 - [Contact](mailto:annmcmillan@gmail.com)
 - [LinkedIn](https://linkedin/in/annmcmillan)
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
-
+______________________________________________________________________________________
 #### Resume Excerpt
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
 
