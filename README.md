@@ -1,8 +1,8 @@
 ### Ann McMillan
-### *Spatial Ecologist and map-maker*
+### *Spatial analyst, ecologist & map-maker*
 [Portfolio](https://tinyurl.org/mcmillanmaps/).
 ________________________________________________________________________________
-#### Current Work
+#### Current work
 I’m currently working on:
 - 🦫beavers
 - 🦦rivers
@@ -10,11 +10,11 @@ I’m currently working on:
 - 🐄 cattle grazing on Mountain meadows + process based restoration.
 - GIS is my favorite game.
 #### Contact
-- [Contact](mailto:annmcmillan@gmail.com)
+- [Email](mailto:annmcmillan@gmail.com)
 - [LinkedIn](https://linkedin/in/annmcmillan)
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
 ______________________________________________________________________________________
-#### Resume Excerpt
+#### Resume excerpt
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
 
 Master's Student, Geographical Information Science
