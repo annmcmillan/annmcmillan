@@ -1,6 +1,5 @@
 Welcome to my Github 🦫🦫🦫
 - 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration. (yes, it's a lot).
--  
 - 📫 How to reach me: ann.mcmillan@sjsu.edu, linkedin/in/annmcmillan
 - 😄 Pronouns: she/her
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
@@ -18,8 +17,6 @@ I build geospatial analytics, cartography, and spatial models across GIS, remote
 
 In Dr. Kate Wilkin's lab and the Wildfire Interdisciplinary Research Center, I use Python pipelines and remote sensing to map wildfire hazards and home hardening. Past work includes beaver habitat suitability, regional crash hotspots, Google Earth Engine restoration tracking application, and evaluating management regimens in montane
 meadows.
-
-End. 
 
 - 📫 How to reach me: ann.mcmillan@sjsu.edu, linkedin/in/annmcmillan
 -->
