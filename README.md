@@ -12,7 +12,7 @@ I’m currently working on:
 #### Contact
 - [Email](mailto:annmcmillan@gmail.com)
 - [LinkedIn](https://linkedin/in/annmcmillan)
-- 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
+- 🦉 Fun fact: I can ID birds by sound as well as sight, without AI, or an app. 
 ______________________________________________________________________________________
 #### Resume excerpt
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
@@ -27,4 +27,3 @@ Researcher with Wildfire Interdisciplinary Research Center , Wilkin Fire Ecology
 
 - [Contact](mailto:annmcmillan@gmail.com)
 - [LinkedIn](https://linkedin/in/annmcmillan)
--->
