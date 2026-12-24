@@ -3,7 +3,7 @@ ________________________________________________________________________________
 ### Spatial Ecologist and map-maker | [Portfolio](https://tinyurl.org/mcmillanmaps/).
 #### Current Work
 - 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration. (yes, it's a lot).
-####[Contact](mailto:annmcmillan@gmail.com)
+#### [Contact](mailto:annmcmillan@gmail.com)
 - 📫 How to reach me: ann.mcmillan@sjsu.edu, [LinkedIn](https://linkedin/in/annmcmillan)
 - 😄 Pronouns: she/her
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
