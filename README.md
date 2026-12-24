@@ -11,7 +11,7 @@ Researcher at the **Wildfire Interdisciplinary Research Center (WIRC)** & **Wilk
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/annmcmillan)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annmcmillan@gmail.com)
 
-> *"GIS is my favorite game."* 🎮🌍
+> *"GIS is my favorite game."* 🌍♕
 
 </div>
 
@@ -40,10 +40,14 @@ I build **geospatial analytics**, **cartographic visualizations**, and **spatial
 ### 🛠️ Tech Stack & Toolkit
 
 - Geospatial & Remote Sensing : GIS (QGIS/ArcGIS), Google Earth Engine, Remote Sensing
-- Programming & Pipelines     : Python, Spatial Analysis Libraries, Automation
+- Programming & Pipelines     : Python, Spatial Analysis, Automation
 - Ecology & Modeling          : Disturbance Ecology, Habitat Modeling, Wildfire Analytics
+
 🦉 Fun Fact
-I can identify birds by sound as well as sight — completely without AI or an app! 🎧🐦
-📫 Let's Connect & Collaborate!
+I can identify birds by sound as well as sight — without AI or an app!🐦
+
 <a href="https://sites.google.com/view/annmcmillangis/maps">
-<b>🌐 Explore My Map Portfolio</b></a> • [LinkedIn](https://linkedin/in/annmcmillan • [Email Me](mailto:ann.mcmillan@gmail.com)
+<b>🌐 Explore My Map Portfolio</b></a> 
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/annmcmillan)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:annmcmillan@gmail.com)
