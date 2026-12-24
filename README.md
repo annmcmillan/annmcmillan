@@ -1,5 +1,5 @@
-## Ann McMillan
-### Spatial Ecologist and map-maker
+### Ann McMillan
+### *Spatial Ecologist and map-maker*
 [Portfolio](https://tinyurl.org/mcmillanmaps/).
 ________________________________________________________________________________
 #### Current Work
