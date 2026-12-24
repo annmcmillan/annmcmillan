@@ -1,11 +1,12 @@
-Welcome to my Github 🦫🦫🦫
+# Ann McMillan
+## Spatial Ecologist and map-maker | This site was built using [GitHub Pages](https://pages.github.com/).
+### Current Work
 - 🦫  I’m currently working on beavers, 🦦rivers, 🔥 home fire defense, 🐄 cattle grazing on Mountain meadows + process based restoration. (yes, it's a lot).
 - 📫 How to reach me: ann.mcmillan@sjsu.edu, linkedin/in/annmcmillan
 - 😄 Pronouns: she/her
 - 🦉 Fun fact: I can ID birds by sound as well as sight, without an AI, or app. 
 
-- 📃
-Resume excerpt: 
+### Resume Excerpt
 I build geospatial analytics, cartography, and spatial models across GIS, remote sensing, and disturbance ecology for California environmental and infrastructure challenges.
 
 Master's Student, Geographical Information Science
